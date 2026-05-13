@@ -1,0 +1,18 @@
+{
+  "ticker": "CRWV",
+  "strategy": "hybrid",
+  "capital": 1000.0,
+  "atr_multiplier": 1.2,
+  "rsi_buy": 50,
+  "rsi_sell": 75,
+  "n_grids": 12,
+  "trend_threshold": 0.12,
+  "walk_forward": {
+    "oos_sharpe": 3.2402,
+    "oos_pnl_pct": 0.2,
+    "oos_drawdown": 0.0175,
+    "oos_trades": 0,
+    "is_sharpe": 3.0159,
+    "score": 3.1729
+  }
+}
